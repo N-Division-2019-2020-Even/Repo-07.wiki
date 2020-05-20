@@ -1,4 +1,4 @@
-# ARDUINO CODE:
+# CODE USED IN TINKERCAD PLATFORM:
 
 const int pingPin = 7;
 
