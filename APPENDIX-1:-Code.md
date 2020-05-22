@@ -79,10 +79,6 @@ void setup()
 
 {
   
- digitalWrite(motorPin1, HIGH);
-
-   digitalWrite(motorPin2, HIGH);
-
  Serial.begin(9600);
 
  pinMode(red,OUTPUT);
@@ -114,6 +110,10 @@ pinMode(green,OUTPUT);
 void loop()
 
 {
+
+ digitalWrite(motorPin1, HIGH);
+
+ digitalWrite(motorPin2, HIGH);
 
   pinMode(pingPin, OUTPUT);
 
